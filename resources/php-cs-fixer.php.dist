@@ -10,6 +10,8 @@ $config = new PhpCsFixer\Config();
 
 return $config
     ->setRiskyAllowed(true)
+    // PHP CS Fixer 3.95 supports PHP syntax up to 8.5 only. Remove once it supports 8.6.
+    ->setUnsupportedPhpVersionAllowed(PHP_VERSION_ID >= 80600)
     ->setRules([
         '@PSR12' => true,
         'array_indentation' => true,
