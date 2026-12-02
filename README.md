@@ -52,7 +52,7 @@ The hooks block the operation when a check fails. No check applies automatic fix
 - PHP `>=8.4 <8.7`
 - Composer
 - Git
-- For the frontend tools: npm and Node.js `^22.13.0 || >=24`
+- For the frontend tools: npm and Node.js `^22.22.2 || ^24.15.0 || >=26`
 
 ### Install the package
 
