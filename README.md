@@ -49,10 +49,10 @@ The hooks block the operation when a check fails. No check applies automatic fix
 
 ### Requirements
 
-- PHP `>=8.4 <8.6`
+- PHP `>=8.4 <8.7`
 - Composer
 - Git
-- For the frontend tools: npm and Node.js `^22.13.0 || >=24`
+- For the frontend tools: npm and Node.js `^22.22.2 || ^24.15.0 || >=26`
 
 ### Install the package
 
@@ -184,7 +184,7 @@ Project-specific adjustments are not supported by the package. When a project ne
 
 The synced workflow assumes a Laravel application tested with `php artisan test` on an in-memory SQLite database.
 
-- It reports the checks `Code Quality`, `Tests (PHP 8.4)`, and `Tests (PHP 8.5)`. Use these names for required status checks.
+- It reports the checks `Code Quality`, `Tests (PHP 8.4)`, `Tests (PHP 8.5)`, and `Tests (PHP 8.6)`. Use these names for required status checks.
 - It installs Composer dependencies without scripts, so it verifies the committed rulesets and never syncs.
 - Its actions are pinned to commit SHAs. A repository that restricts allowed actions must permit them.
 
