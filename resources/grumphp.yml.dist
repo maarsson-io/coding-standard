@@ -88,7 +88,7 @@ grumphp:
             triggered_by: ['css', 'scss', 'vue']
 
         # PHPMD - Mess Detector
-        phpmd:
+        phpmd3:
             ruleset: ['phpmd.yml']
             triggered_by: ['php']
             exclude: []
@@ -234,7 +234,7 @@ grumphp:
         git_pre_push:
             tasks:
                 - phpstan
-                - phpmd
+                - phpmd3
                 - phpunit
                 - composer_validate_autoload
 

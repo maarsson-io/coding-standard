@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a51644a735aaeddc759825aaf8f36e51",
+    "content-hash": "b9c83259a3a0081e08c523dbf085eb4d",
     "packages": [
         {
             "name": "amphp/amp",
